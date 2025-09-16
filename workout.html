@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitFlix Workouts - Choose Your Workout</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fafafa;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      color: #2e8b57;
+      text-align: center;
+      margin-bottom: 5px;
+    }
+
+    .instruction {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .btn-group {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #2e8b57;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      margin: 0 7px 10px 7px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+      min-width: 100px;
+      box-shadow: 0 3px 6px rgb(46 139 87 / 0.5);
+    }
+
+    .btn:hover {
+      background: #246b44;
+      box-shadow: 0 5px 10px rgb(36 107 68 / 0.7);
+    }
+
+    .btn.active {
+      background-color: #1b4d31;
+      box-shadow: 0 0 15px #1b4d31;
+    }
+
+    .workout-category {
+      display: none;
+      background: white;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+      max-width: 700px;
+      margin: 0 auto 30px;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .workout-category.active {
+      display: block;
+      opacity: 1;
+    }
+
+    .workout-item {
+      margin-bottom: 18px;
+    }
+
+    .workout-item h3 {
+      margin: 0 0 6px 0;
+      color: #2e8b57;
+      font-size: 1.15rem;
+    }
+
+    .workout-item p {
+      margin: 0;
+      font-size: 1rem;
+      color: #444;
+    }
+
+    .results-info {
+      text-align: center;
+      margin-bottom: 20px;
+      font-style: italic;
+      color: #444;
+      font-weight: 600;
+      font-size: 1rem;
+      min-height: 24px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>FitFlix Workouts</h1>
+  <div class="instruction">Use the buttons below to filter and find workouts that suit your plan.</div>
+
+  <div class="btn-group" aria-label="Workout category filter">
+    <button class="btn active" onclick="filterSelection('all', this)">All Workouts</button>
+    <button class="btn" onclick="filterSelection('yoga', this)">Yoga</button>
+    <button class="btn" onclick="filterSelection('hiit', this)">HIIT</button>
+    <button class="btn" onclick="filterSelection('strength', this)">Strength</button>
+    <button class="btn" onclick="filterSelection('dance', this)">Dance</button>
+  </div>
+
+  <div id="results" class="results-info">Showing all workouts</div>
+
+  <div id="all" class="workout-category active">
+    <h2>All Workouts</h2>
+    <p>Select a category above to filter workouts.</p>
+  </div>
+
+  <div id="yoga" class="workout-category">
+    <h2>Yoga Flow</h2>
+    <div class="workout-item"><h3>Morning Stretch</h3><p>Gentle full-body yoga stretches.</p></div>
+    <div class="workout-item"><h3>Sun Salutation Series</h3><p>Classic sun salutations flow for flexibility.</p></div>
+    <div class="workout-item"><h3>Evening Relaxation</h3><p>Calming poses to relax the mind.</p></div>
+    <div class="workout-item"><h3>Balance Building</h3><p>Improve your balance and stability.</p></div>
+    <div class="workout-item"><h3>Core Strength Yoga</h3><p>Strengthen your core through yoga.</p></div>
+    <div class="workout-item"><h3>Breathing Techniques</h3><p>Pranayama for mental clarity.</p></div>
+    <div class="workout-item"><h3>Seated Yoga</h3><p>Yoga poses for desk workers.</p></div>
+    <div class="workout-item"><h3>Hip Openers</h3><p>Increase hip mobility and release tension.</p></div>
+    <div class="workout-item"><h3>Shoulder & Neck</h3><p>You don’t need to carry tension there anymore.</p></div>
+    <div class="workout-item"><h3>Yoga for Flexibility</h3><p>Deep stretches to increase flexibility.</p></div>
+    <div class="workout-item"><h3>Sunset Flow</h3><p>Evening yoga for unwinding and relaxing.</p></div>
+    <div class="workout-item"><h3>Yoga for Sleep</h3><p>Gentle yoga to help you sleep better.</p></div>
+    <div class="workout-item"><h3>Detox Yoga</h3><p>Twisting poses to detoxify body and mind.</p></div>
+    <div class="workout-item"><h3>Power Yoga</h3><p>Dynamic yoga for strength and stamina.</p></div>
+    <div class="workout-item"><h3>Chair Yoga</h3><p>Accessibility-focused yoga using a chair.</p></div>
+  </div>
+
+  <div id="hiit" class="workout-category">
+    <h2>HIIT Express</h2>
+    <div class="workout-item"><h3>Full Body Blast</h3><p>High-intensity interval training for full body.</p></div>
+    <div class="workout-item"><h3>Core Crusher</h3><p>Sculpt your abs quickly.</p></div>
+    <div class="workout-item"><h3>Cardio Burnout</h3><p>Fast-paced cardio for endurance.</p></div>
+    <div class="workout-item"><h3>Upper Body Explosion</h3><p>Arm & chest focused intervals.</p></div>
+    <div class="workout-item"><h3>Leg Burn</h3><p>Intense legs and glutes session.</p></div>
+    <div class="workout-item"><h3>Tabata Sprint</h3><p>High-intensity sprint intervals.</p></div>
+    <div class="workout-item"><h3>Jump & Burn</h3><p>Jumping moves for fat loss.</p></div>
+    <div class="workout-item"><h3>Speed & Agility</h3><p>Boost your quickness and stamina.</p></div>
+    <div class="workout-item"><h3>Power Punches</h3><p>Boxing inspired HIIT.</p></div>
+    <div class="workout-item"><h3>Squat & Jump</h3><p>Lower body explosive moves.</p></div>
+    <div class="workout-item"><h3>Core & Cardio</h3><p>Core strength with cardio.</p></div>
+    <div class="workout-item"><h3>Mountain Climbers</h3><p>Core and cardio conditioning.</p></div>
+    <div class="workout-item"><h3>Push-Up Power</h3><p>Upper body HIIT push-ups.</p></div>
+    <div class="workout-item"><h3>Jump Rope Intervals</h3><p>High-intensity jump rope.</p></div>
+    <div class="workout-item"><h3>HIIT Circuit</h3><p>Full body HIIT circuit.</p></div>
+  </div>
+
+  <div id="strength" class="workout-category">
+    <h2>Strength Training</h2>
+    <div class="workout-item"><h3>Upper Body Strength</h3><p>Dumbbell & bodyweight focused session.</p></div>
+    <div class="workout-item"><h3>Lower Body Sculpt</h3><p>Legs and glutes strength workout.</p></div>
+    <div class="workout-item"><h3>Total Body Conditioning</h3><p>Full-body resistance training.</p></div>
+    <div class="workout-item"><h3>Core Power</h3><p>Strengthen your abs and back.</p></div>
+    <div class="workout-item"><h3>Push & Pull</h3><p>Balanced upper body workout.</p></div>
+    <div class="workout-item"><h3>Leg Blast</h3><p>Squats, lunges and more.</p></div>
+    <div class="workout-item"><h3>Back & Biceps</h3><p>Focus on pull muscles.</p></div>
+    <div class="workout-item"><h3>Chest & Triceps</h3><p>Push muscle strength session.</p></div>
+    <div class="workout-item"><h3>Glute Activation</h3><p>Target your glutes effectively.</p></div>
+    <div class="workout-item"><h3>Dumbbell Circuit</h3><p>Full body dumbbell exercises.</p></div>
+    <div class="workout-item"><h3>Bodyweight Strength</h3><p>Strength exercises without equipment.</p></div>
+    <div class="workout-item"><h3>Strength & Endurance</h3><p>Combine strength and stamina.</p></div>
+    <div class="workout-item"><h3>Powerlifting Basics</h3><p>Learn squat, bench, deadlift form.</p></div>
+    <div class="workout-item"><h3>Core & Stability</h3><p>Balance training for core strength.</p></div>
+    <div class="workout-item"><h3>Shoulder Sculpt</h3><p>Shape and strengthen shoulders.</p></div>
+  </div>
+
+  <div id="dance" class="workout-category">
+    <h2>Dance Fitness</h2>
+    <div class="workout-item"><h3>Latin Dance Party</h3><p>High-energy cardio dance workout.</p></div>
+    <div class="workout-item"><h3>Hip-Hop Groove</h3><p>Fun rhythm based cardio session.</p></div>
+    <div class="workout-item"><h3>Cool Down Dance</h3><p>Relaxing, low-impact dance moves.</p></div>
+    <div class="workout-item"><h3>Zumba Basics</h3><p>Intro to Zumba dance fitness.</p></div>
+    <div class="workout-item"><h3>Jazzercise</h3><p>Dance cardio workout.</p></div>
+    <div class="workout-item"><h3>Bollywood Beats</h3><p>Energetic Indian dance cardio.</p></div>
+    <div class="workout-item"><h3>Salsa Steps</h3><p>Basic salsa dance moves.</p></div>
+    <div class="workout-item"><h3>Dance Interval Training</h3><p>Mix dance and HIIT.</p></div>
+    <div class="workout-item"><h3>Line Dancing</h3><p>Group choreography fun.</p></div>
+    <div class="workout-item"><h3>Street Dance Routine</h3><p>Urban style dance workout.</p></div>
+    <div class="workout-item"><h3>Ballet Fitness</h3><p>Ballet inspired fitness moves.</p></div>
+    <div class="workout-item"><h3>Dance Cardio Burn</h3><p>Intense cardio dance session.</p></div>
+    <div class="workout-item"><h3>Body Roll Basics</h3><p>Learn smooth dance moves.</p></div>
+    <div class="workout-item"><h3>Freestyle Fun</h3><p>Dance freely and have fun.</p></div>
+    <div class="workout-item"><h3>Dance Stretch</h3><p>Stretching with dance movements.</p></div>
+  </div>
+
+  <script>
+    function filterSelection(category, btn) {
+      const categories = document.querySelectorAll('.workout-category');
+      categories.forEach(cat => {
+        cat.classList.remove('active');
+      });
+
+      const buttons = document.querySelectorAll('.btn-group .btn');
+      buttons.forEach(b => b.classList.remove('active'));
+
+      if (category === 'all') {
+        document.getElementById('all').classList.add('active');
+        document.getElementById('results').textContent = "Showing all workouts";
+      } else {
+        document.getElementById(category).classList.add('active');
+        // Optional: show number of workouts currently visible
+        const count = document.getElementById(category).querySelectorAll('.workout-item').length;
+        document.getElementById('results').textContent = `Showing workouts in ${category.charAt(0).toUpperCase() + category.slice(1)}`;
+      }
+      btn.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

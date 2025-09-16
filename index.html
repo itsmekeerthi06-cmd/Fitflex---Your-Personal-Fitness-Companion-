@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitFlix - Fitness Streaming</title>
+  <style>
+    /* GLOBAL */
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background:#fff;
+      color: #333;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #222;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 950px;
+      margin: auto;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #ddd;
+      margin: 30px auto;
+      width: 85%;
+    }
+
+    /* HEADER */
+    header {
+      background:#2e8b57;
+      color: white;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2rem;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+    }
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    header nav a:hover {
+      color: #a7ffeb;
+    }
+
+    /* TABLE */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 15px;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background: #00bfa6;
+      color: white;
+    }
+    tr:hover {
+      background: #f0faff;
+    }
+
+    /* BMI SECTION */
+    .bmi-section {
+      text-align: center;
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .bmi-section:hover {
+      transform: scale(1.02);
+    }
+    .bmi-section input {
+      margin: 5px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    .bmi-section button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      cursor: pointer;
+      border: none;
+      background: linear-gradient(to right, #00bfa6, #5e60ce);
+      color: white;
+      border-radius: 8px;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .bmi-section button:hover {
+      transform: scale(1.05);
+      background: linear-gradient(to right, #5e60ce, #00bfa6);
+    }
+
+    /* FORM */
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    form button {
+      width: 100%;
+      padding: 14px;
+      background:fff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+    }
+    form button:hover {
+      transform: scale(1.03);
+      background: linear-gradient(to right, #5e60ce, #00bfa6);
+    }
+
+    /* BLOCKQUOTES */
+    blockquote {
+      background: #ffff;
+      padding: 15px;
+      border-left: 6px solid #00bfa6;
+      margin: 15px 0;
+      border-radius: 8px;
+      font-style: italic;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    }
+
+    /* PROGRESS + METER */
+    progress, meter {
+      width: 100%;
+      height: 20px;
+      margin-top: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background:#2e8b57;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1> Welcome To FitFlix 💪 </h1>
+    <nav>
+      <a href="#home">Home</a> |
+      <a href="#programs">Programs</a> |
+      <a href="#plans">Plans</a> |
+      <a href="#faq">FAQ</a> |
+      <a href="#reviews">Reviews</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home">
+    <h2>🏠 Home</h2>
+    <p style="text-align:center;font-size:1.1rem;">Your <b>personal fitness streaming platform</b>. Stay strong, stay motivated, workout anywhere, anytime! 🚀</p>
+    <div style="text-align:center;">
+      <iframe width="400" height="225" src="https://www.youtube.com/embed/1fPqhOr82dM" title="10 Easy Home Workouts Animation" frameborder="0" allowfullscreen></iframe>
+      <p><small>🎥 10 Easy Home Workouts for Everyone</small></p>
+    </div>
+  </section>
+  <hr>
+
+
+
+    
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 FitFlix | Made with ❤️ for fitness lovers.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitFlix Fitness Program FAQ & Ask a Question</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #fafafa;
+      margin: 20px;
+      color: #333;
+    }
+    h1 {
+      color: #2e8b57;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .faq-container {
+      max-width: 700px;
+      margin: 0 auto 40px;
+      background: white;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    }
+    .faq-item {
+      border-bottom: 1px solid #ddd;
+      padding: 15px 0;
+      cursor: pointer;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+    .faq-question {
+      font-weight: bold;
+      font-size: 1.1rem;
+      position: relative;
+      padding-right: 25px;
+    }
+    .faq-question::after {
+      content: '+';
+      position: absolute;
+      right: 0;
+      top: 0;
+      font-size: 1.5rem;
+      color: #2e8b57;
+      line-height: 1;
+      transition: transform 0.3s ease;
+    }
+    .faq-item.active .faq-question::after {
+      content: '-';
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding-top 0.4s ease;
+      color: #555;
+      margin-top: 5px;
+      font-size: 1rem;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 700px;
+      padding-top: 10px;
+    }
+    form {
+      max-width: 700px;
+      margin: 0 auto;
+      background: white;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    }
+    form h2 {
+      color: #2e8b57;
+      margin-bottom: 10px;
+      font-size: 1.8rem;
+      text-align: center;
+    }
+    .ask-prompt {
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 25px;
+      color: #444;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 8px;
+      margin-top: 15px;
+    }
+    input[type="text"], input[type="email"], textarea {
+      width: 100%;
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+      resize: vertical;
+    }
+    textarea {
+      min-height: 100px;
+    }
+    button[type="submit"] {
+      margin-top: 20px;
+      background-color: #2e8b57;
+      color: #fff;
+      font-weight: bold;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s ease;
+      display: block;
+      width: 100%;
+    }
+    button[type="submit"]:hover {
+      background-color: #246b44;
+    }
+    .user-question {
+      margin-top: 15px;
+      border-top: 1px solid #ddd;
+      padding-top: 15px;
+      font-style: italic;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Frequently Asked Questions - FitFlix Fitness Programs</h1>
+
+  <div class="faq-container" id="faq-container">
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">How personalized are the workout plans?</div>
+      <div class="faq-answer">Our programs adapt to your fitness level, goals, and preferences.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Do I need special equipment?</div>
+      <div class="faq-answer">Some workouts require minimal equipment; many have bodyweight options.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Can I pause or cancel my subscription?</div>
+      <div class="faq-answer">Yes, you may pause or cancel anytime via your account settings.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">How can I track my progress?</div>
+      <div class="faq-answer">Use our dashboard to log workouts, body stats, and set milestones.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">What makes FitFlix different from other fitness apps?</div>
+      <div class="faq-answer">FitFlix offers personalized coaching, adaptive workouts, and a supportive community.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Are there beginner-friendly workouts?</div>
+      <div class="faq-answer">Yes, we provide modifications and beginner-focused routines for all levels.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Do programs include nutrition advice?</div>
+      <div class="faq-answer">Tailored nutrition tips and meal planning are included in most programs.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Can I join a community for support?</div>
+      <div class="faq-answer">FitFlix has an active community forum and live Q&A sessions for members.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">How frequently are new workouts added?</div>
+      <div class="faq-answer">New workouts are added monthly to keep the programs fresh and engaging.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Can I access workouts offline?</div>
+      <div class="faq-answer">Select plans offer offline access via our mobile app for convenience.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Is expert coaching available?</div>
+      <div class="faq-answer">Premium members get access to personal coaching and live sessions.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">What if I have a health condition?</div>
+      <div class="faq-answer">Consult a healthcare provider, and we provide adaptations for many conditions.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Can I switch programs mid-subscription?</div>
+      <div class="faq-answer">Yes, you can adjust your plan anytime to fit your evolving fitness goals.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Are there achievements or rewards?</div>
+      <div class="faq-answer">We award badges and certificates to celebrate your milestones and progress.</div>
+    </div>
+
+    <div class="faq-item" tabindex="0">
+      <div class="faq-question">Which devices support FitFlix?</div>
+      <div class="faq-answer">FitFlix is accessible via desktop browsers and mobile devices, with apps coming soon.</div>
+    </div>
+  </div>
+
+  <form id="questionForm">
+    <h2>Have a Question? Ask Us!</h2>
+    <div class="ask-prompt">If you don’t see your question here, please ask below and we’ll get back to you!</div>
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" required placeholder="Enter your name" />
+    
+    <label for="email">Your Email</label>
+    <input type="email" id="email" name="email" required placeholder="Enter your email" />
+    
+    <label for="question">Your Question</label>
+    <textarea id="question" name="question" required placeholder="Type your question here"></textarea>
+    
+    <button type="submit">Submit Question</button>
+  </form>
+
+  <script>
+    const faqItems = document.querySelectorAll('.faq-item');
+
+    faqItems.forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+      });
+
+      item.addEventListener('keydown', e => {
+        if(e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          item.click();
+        }
+      });
+    });
+
+    const form = document.getElementById('questionForm');
+    const faqContainer = document.getElementById('faq-container');
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const question = form.question.value.trim();
+
+      if (!name || !email || !question) {
+        alert('Please complete all fields.');
+        return;
+      }
+
+      const newFaqItem = document.createElement('div');
+      newFaqItem.classList.add('faq-item');
+      newFaqItem.tabIndex = 0;
+      newFaqItem.innerHTML = `
+        <div class="faq-question">${name} asked:</div>
+        <div class="faq-answer">${question}<br><em>Answer pending...</em></div>
+      `;
+
+      faqContainer.prepend(newFaqItem);
+
+      newFaqItem.addEventListener('click', () => {
+        newFaqItem.classList.toggle('active');
+      });
+
+      newFaqItem.addEventListener('keydown', e => {
+        if(e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          newFaqItem.click();
+        }
+      });
+
+      form.reset();
+
+      alert('Thank you for your question! We will respond shortly.');
+    });
+  </script>
+
+</body>
+</html>

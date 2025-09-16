@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitFlix Plans</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    header {
+      background: #2e8b57;
+      color: #fff;
+      padding: 1em;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    nav {
+      margin-top: 0.5em;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .plan-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .ribbon {
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      background: #ff4747;
+      color: white;
+      padding: 5px 15px;
+      font-size: 0.9rem;
+      font-weight: bold;
+      border-radius: 0 8px 0 8px;
+    }
+
+    .plan-title {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #2e8b57;
+    }
+
+    .plan-price {
+      font-size: 1.6rem;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    .trial-info {
+      background: #e6f7ed;
+      color: #2e8b57;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 1rem;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 1em 0;
+    }
+
+    ul li {
+      margin: 0.6em 0;
+      font-size: 1.05rem;
+    }
+
+    .choose-btn {
+      display: inline-block;
+      margin-top: 1em;
+      padding: 0.7em 1.2em;
+      background: #2e8b57;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .choose-btn:hover {
+      background: #246b44;
+    }
+
+    footer {
+      background: #2e8b57;
+      text-align: center;
+      color: #fff;
+      padding: 1em;
+      margin-top: 2em;
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <h1>💡 FitFlix Membership Plans</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="plans.html">Plans</a>
+      <a href="faq.html">FAQ</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="bmi.html">BMI</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Basic Plan -->
+    <div class="plan-card">
+      <span class="ribbon">7‑Day Free Trial</span>
+      <h2 class="plan-title">Basic Plan</h2>
+      <p class="plan-price">₹799 / month</p>
+      <div class="trial-info">✨ Try FREE for 7 Days, then ₹799/month</div>
+      <ul>
+        <li>✔️ Access to Yoga & Dance programs</li>
+        <li>✔️ 10 workouts/month</li>
+        <li>✔️ Community support</li>
+      </ul>
+      <a href="payment.html" class="choose-btn">Start Free Trial</a>
+    </div>
+
+    <!-- Standard Plan -->
+    <div class="plan-card">
+      <span class="ribbon">7‑Day Free Trial</span>
+      <h2 class="plan-title">Standard Plan</h2>
+      <p class="plan-price">₹1,599 / month</p>
+      <div class="trial-info">✨ Try FREE for 7 Days, then ₹1,599/month</div>
+      <ul>
+        <li>✔️ Access to all programs</li>
+        <li>✔️ Unlimited workouts</li>
+        <li>✔️ Nutrition & wellness tips</li>
+        <li>✔️ Priority support</li>
+      </ul>
+      <a href="payment.html" class="choose-btn">Start Free Trial</a>
+    </div>
+
+    <!-- Premium Plan -->
+    <div class="plan-card">
+      <span class="ribbon">7‑Day Free Trial</span>
+      <h2 class="plan-title">Premium Plan</h2>
+      <p class="plan-price">₹2,399 / month</p>
+      <div class="trial-info">✨ Try FREE for 7 Days, then ₹2,399/month</div>
+      <ul>
+        <li>✔️ Everything in Standard</li>
+        <li>✔️ 1‑on‑1 personal coaching</li>
+        <li>✔️ Custom workout plan</li>
+        <li>✔️ Weekly progress tracking</li>
+      </ul>
+      <a href="payment.html" class="choose-btn">Start Free Trial</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 FitFlix | Enjoy a free 7‑day trial on all plans. Cancel anytime.</p>
+  </footer>
+
+</body>
+</html>
